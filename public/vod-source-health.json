@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T01:12:27Z",
+  "checked_at": "2026-12-08T06:26:56Z",
   "check": "one ac=class request per source; HTTPS except the exact user-authorized HTTP IP:9981 endpoint; no redirect, credentials, code execution, or media download",
   "probe_environment": "github-actions/ubuntu-24.04",
   "source_count": 24,
-  "healthy_count": 24,
+  "healthy_count": 23,
   "sources": [
     {
       "key": "vod_dytt_m3u8",
@@ -13,7 +13,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 696,
+      "duration_ms": 873,
       "response_shape": "json:32"
     },
     {
@@ -23,7 +23,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 72,
+      "duration_ms": 552,
       "response_shape": "json:44"
     },
     {
@@ -31,10 +31,9 @@
       "name": "天涯资源",
       "type": 1,
       "transport": "https",
-      "status": "ok",
-      "http_status": 200,
-      "duration_ms": 174,
-      "response_shape": "json:39"
+      "status": "request_failed",
+      "http_status": 0,
+      "duration_ms": 10050
     },
     {
       "key": "vod_xinlang",
@@ -43,7 +42,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 542,
+      "duration_ms": 506,
       "response_shape": "json:48"
     },
     {
@@ -53,7 +52,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 535,
+      "duration_ms": 702,
       "response_shape": "json:48"
     },
     {
@@ -63,7 +62,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 337,
+      "duration_ms": 176,
       "response_shape": "json:48"
     },
     {
@@ -73,7 +72,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 199,
+      "duration_ms": 263,
       "response_shape": "json:61"
     },
     {
@@ -83,7 +82,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 528,
+      "duration_ms": 214,
       "response_shape": "json:32"
     },
     {
@@ -93,7 +92,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 205,
+      "duration_ms": 212,
       "response_shape": "xml"
     },
     {
@@ -103,7 +102,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 179,
+      "duration_ms": 209,
       "response_shape": "json:44"
     },
     {
@@ -113,7 +112,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 619,
+      "duration_ms": 863,
       "response_shape": "json:40"
     },
     {
@@ -123,7 +122,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 181,
+      "duration_ms": 264,
       "response_shape": "json:59"
     },
     {
@@ -133,7 +132,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 602,
+      "duration_ms": 816,
       "response_shape": "json:31"
     },
     {
@@ -143,7 +142,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 162,
+      "duration_ms": 180,
       "response_shape": "json:54"
     },
     {
@@ -153,7 +152,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 748,
+      "duration_ms": 852,
       "response_shape": "json:51"
     },
     {
@@ -163,7 +162,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 707,
+      "duration_ms": 1019,
       "response_shape": "json:31"
     },
     {
@@ -173,7 +172,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 610,
+      "duration_ms": 730,
       "response_shape": "xml"
     },
     {
@@ -183,7 +182,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 694,
+      "duration_ms": 920,
       "response_shape": "xml"
     },
     {
@@ -193,7 +192,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 74,
+      "duration_ms": 175,
       "response_shape": "json:63"
     },
     {
@@ -203,7 +202,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 433,
+      "duration_ms": 181,
       "response_shape": "json:44"
     },
     {
@@ -213,7 +212,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 499,
+      "duration_ms": 729,
       "response_shape": "json:62"
     },
     {
@@ -223,7 +222,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 216,
+      "duration_ms": 160,
       "response_shape": "json:2"
     },
     {
@@ -233,7 +232,7 @@
       "transport": "https",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 117,
+      "duration_ms": 184,
       "response_shape": "json:53"
     },
     {
@@ -243,7 +242,7 @@
       "transport": "http_ip_nonstandard_port",
       "status": "ok",
       "http_status": 200,
-      "duration_ms": 329,
+      "duration_ms": 394,
       "response_shape": "json:21"
     }
   ]
